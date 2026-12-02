@@ -1,0 +1,33 @@
+X-GM-THRID: 1825620867543029103
+X-Gmail-Labels: Inbox,Important,Opened
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from mx1.gama-trade.example (mx1.gama-trade.example. [192.0.2.32])
+ by mx.google.com with ESMTPS id 9jsimethusg2mb for
+ <nikola.ilic.alfa@gmail.com>; Wed, 09 Apr 2025 02:20:00 -0700 (PDT)
+Received: from [10.0.6.198] by mx1.gama-trade.example with ESMTPSA id
+ bi9u8r99bh; Wed, 09 Apr 2025 11:19:57 +0200
+Return-Path: <zoran.milic@gama-trade.example>
+Authentication-Results: mx.google.com; dkim=pass header.i=@gama-trade.example
+ header.s=mail header.b=iw568jp3; spf=pass (google.com: domain of
+ zoran.milic@gama-trade.example designates 192.0.2.32 as permitted sender)
+ smtp.mailfrom=gama-trade.example; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=gama-trade.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gama-trade.example;
+ s=mail; h=from:to:subject:date:message-id;
+ bh=XjGayxZhiC0xXkfXcoVgoYLNWuWpHoMyPHJpJJuysZc=;
+ b=XjGayxZhiC0xXkfXcoVgoYLNWuWpHoMyPHJpJJuysZc=
+From: Zoran =?utf-8?q?Mili=C4=87?= <zoran.milic@gama-trade.example>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa@gmail.com>
+Subject: Termin sastanka
+Date: Wed, 09 Apr 2025 11:26:00 +0200
+Message-ID: <c1043e311e947b60.1562@mx1.gama-trade.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Poštovani,
+
+u prilogu je traženi materijal. Javite ako treba još nešto.
+
+Srdačan pozdrav,
+Zoran

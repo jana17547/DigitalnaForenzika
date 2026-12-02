@@ -1,0 +1,13 @@
+# virtuelno okruženje
+.venv/
+
+# Python keš
+__pycache__/
+*.pyc
+.pytest_cache/
+
+~$*
+
+screenshots/
+
+*.docx

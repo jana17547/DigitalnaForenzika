@@ -1,0 +1,3 @@
+# arhive se čuvaju bajt-po-bajt (heš mora ostati isti)
+*.mbox -text
+*.eml -text

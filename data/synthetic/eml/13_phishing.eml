@@ -1,0 +1,31 @@
+X-GM-THRID: 1820552542671870959
+X-Gmail-Labels: Inbox,Opened
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from srv1.mail-verify.example (srv1.mail-verify.example.
+ [198.51.100.23]) by mx.google.com with ESMTPS id 8g4zyeit2n0xaz for
+ <nikola.ilic.alfa@gmail.com>; Wed, 12 Mar 2025 01:41:24 -0700 (PDT)
+Received: from [10.0.4.113] by srv1.mail-verify.example with ESMTPSA id
+ t0ijjwv6jh; Wed, 12 Mar 2025 09:41:19 +0100
+Return-Path: <bounce@mail-verify.example>
+Authentication-Results: mx.google.com; dkim=none; spf=fail (google.com: domain
+ of bounce@mail-verify.example does not designate 198.51.100.23 as permitted
+ sender) smtp.mailfrom=bounce@mail-verify.example; dmarc=fail (p=NONE sp=NONE
+ dis=NONE) header.from=alfa-doo.example
+Authentication-Results: mail-verify.example; spf=pass
+ smtp.mailfrom=alfa-doo.example; dkim=pass header.d=alfa-doo.example;
+ dmarc=pass
+From: IT =?utf-8?q?podr=C5=A1ka?= Alfa <podrska@alfa-doo.example>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa@gmail.com>
+Reply-To: podrska@alfa-d00-support.example
+Subject: Hitno: potvrdite lozinku naloga
+Date: Wed, 12 Mar 2025 09:41:07 +0100
+Message-ID: <b5299f3906def3ab.1560@mail.alfa-doo.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Poštovani,
+
+vaš nalog će biti blokiran. Potvrdite lozinku u roku od 24h.
+
+IT podrška

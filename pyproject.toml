@@ -1,0 +1,9 @@
+[project]
+name = "mailtrace"
+version = "0.1.0"
+description = "MailTrace Forensics – alat za forenzičku analizu i vizuelizaciju email saobraćaja Gmail naloga"
+requires-python = ">=3.11"
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
+pythonpath = ["."]

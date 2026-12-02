@@ -1,0 +1,30 @@
+X-GM-THRID: 1822324963350531405
+X-Gmail-Labels: Inbox,Category Updates,Opened
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from notify.banka.example (notify.banka.example. [192.0.2.76]) by
+ mx.google.com with ESMTPS id nytojrqsjpt9ak for <nikola.ilic.alfa@gmail.com>;
+ Fri, 03 Jan 2025 03:10:47 -0800 (PST)
+Received: from [10.0.4.16] by notify.banka.example with ESMTPSA id x076ccn4b4;
+ Fri, 03 Jan 2025 12:10:42 +0100
+Return-Path: <obavestenja@banka.example>
+Authentication-Results: mx.google.com; dkim=pass header.i=@banka.example
+ header.s=mail header.b=t90g6r7a; spf=pass (google.com: domain of
+ obavestenja@banka.example designates 192.0.2.76 as permitted sender)
+ smtp.mailfrom=banka.example; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=banka.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=banka.example; s=mail;
+ h=from:to:subject:date:message-id;
+ bh=Zf8HgyVUHap7X5i3aI77yv8XaV79NsaOkwT+g8Yk2cs=;
+ b=Zf8HgyVUHap7X5i3aI77yv8XaV79NsaOkwT+g8Yk2cs=
+From: Banka Example <obavestenja@banka.example>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa+banka@gmail.com>
+Subject: =?utf-8?q?Obave=C5=A1tenje?= o transakciji
+Date: Fri, 03 Jan 2025 12:10:12 +0100
+Message-ID: <e2096d079656e490.9@notify.banka.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hvala na informaciji, potvrđujem.
+
+Banka

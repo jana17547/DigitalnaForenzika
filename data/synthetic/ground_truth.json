@@ -1,0 +1,90 @@
+{
+  "opis": "Ground truth za sintetičku Gmail arhivu (MailTrace Forensics)",
+  "seed": 2025,
+  "vlasnik": "nikola.ilic.alfa@gmail.com",
+  "vremenska_zona": "Europe/Belgrade",
+  "period": [
+    "2025-01-01",
+    "2025-06-30"
+  ],
+  "poruka_u_mbox_fajlu": 1718,
+  "jedinstvenih_poruka": 1715,
+  "duplikata": 3,
+  "eml_fajlova": 15,
+  "aliasi_vlasnika": [
+    "Nikola.Ilic.Alfa@gmail.com",
+    "nikola.ilic.alfa+banka@gmail.com",
+    "nikolailicalfa@gmail.com"
+  ],
+  "dogadjaji": {
+    "legit_spike": {
+      "dates": [
+        "2025-02-24",
+        "2025-02-25",
+        "2025-02-26",
+        "2025-02-27"
+      ],
+      "napomena": "Skok aktivnosti je legitiman (rok za tender)."
+    },
+    "phishing": {
+      "message_id": "<b5299f3906def3ab.1560@mail.alfa-doo.example>",
+      "ocekivani_indikatori": [
+        "autentifikacija_neuspela",
+        "reply_to_razlicit"
+      ],
+      "napomena": "Sadrži i podmetnuto Authentication-Results zaglavlje (mail-verify.example) koje tvrdi da sve prolazi – alat sme da veruje samo zapisu mx.google.com."
+    },
+    "backdated": {
+      "message_id": "<0d96dc62c938ab0d.1561@mail.delta-logistika.example>",
+      "date_zaglavlje": "2025-02-14T10:12:33+01:00",
+      "primljeno": "2025-05-20T14:31:02+02:00",
+      "ocekivani_indikatori": [
+        "date_received_neslaganje"
+      ]
+    },
+    "clock_skew_tolerated": {
+      "message_id": "<c1043e311e947b60.1562@mx1.gama-trade.example>",
+      "razlika_minuta": 6,
+      "ocekivani_indikatori": []
+    },
+    "new_intensive_contact": {
+      "address": "dragan.savic@omega-tech.example",
+      "prvi_kontakt": "2025-04-07",
+      "broj_poruka": 136
+    },
+    "exfiltration": {
+      "private_address": "nikola.ilic.privatno@gmail.com",
+      "message_ids": [
+        "<CAG0wYTAMr9CJleflXGFflYAdoja4xeuNHZclw1v6l@mail.gmail.com>",
+        "<CAIssKhGOkeqyghZLHLnnvGEto5RhASK9cEwa7zaJ2@mail.gmail.com>",
+        "<CAd8C2tGTCjfYIikSp1xz8UcF0cwQnlpdPNSSyIuEm@mail.gmail.com>",
+        "<CAjDR6bw1qUjK6Nir5Ueg9mKFyaRIl3liK7Y7P91Bs@mail.gmail.com>",
+        "<CAbjj3bjdKZglBpXc4z1kkWzD3ZuE9kDJPSYLpZWpc@mail.gmail.com>",
+        "<CAs1vY2TC0VRRJG8jKMAZ4zzr0X2pMinbxiAmg9Kzj@mail.gmail.com>",
+        "<CAzZudqWxdmwRsY1SSs3wCm9ucDK2AhWt5oTaD82Wy@mail.gmail.com>",
+        "<CAa4R2m6Yje36ZD3c3BWUUJDj51lQva1TJNkL5M2Kf@mail.gmail.com>",
+        "<CAYoow7ywiOnmWnWMnyjPSXxo3OvRuYe5AM25uLDPq@mail.gmail.com>",
+        "<CAwkVMenTlNv7okPgIsJpj7ioMM0E73uKpXuTjvtV2@mail.gmail.com>",
+        "<CAkwyx6BnakkvIu3b5UY0DjkXSHRPO6ojrqu3mWgWe@mail.gmail.com>",
+        "<CAWb12Vr3ICCgWWl0Rlj4auxNSC1U37HCf8G1juj3k@mail.gmail.com>"
+      ],
+      "period": [
+        "2025-06-02",
+        "2025-06-21"
+      ],
+      "vreme": "23:00–02:20"
+    },
+    "orphan_replies": {
+      "message_ids": [
+        "<80cb18715010f8a1.1711@smtp.beta-group.example>",
+        "<e32460525b8d2e24.1712@mx1.gama-trade.example>",
+        "<41c80254e1f33e8a.1713@smtp.beta-group.example>",
+        "<bd1daad79b946c99.1714@mail.delta-logistika.example>"
+      ]
+    },
+    "no_message_id": {
+      "subject": "Izvod za januar",
+      "datum": "2025-02-03T08:26:08+01:00"
+    }
+  }
+}

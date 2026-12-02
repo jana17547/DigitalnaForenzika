@@ -1,0 +1,12 @@
+# Podešavanja Streamlit aplikacije
+
+[browser]
+# Forenzički alat ne šalje nikakve podatke o korišćenju na internet.
+gatherUsageStats = false
+
+[theme]
+# Grafikoni su pravljeni za svetlu pozadinu.
+base = "light"
+
+[client]
+toolbarMode = "minimal"

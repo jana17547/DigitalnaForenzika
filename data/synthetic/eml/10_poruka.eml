@@ -1,0 +1,28 @@
+X-GM-THRID: 1827969118135386230
+X-Gmail-Labels: Spam,Unread
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from smtp.brza-zarada.example (smtp.brza-zarada.example.
+ [198.51.100.57]) by mx.google.com with ESMTPS id f176taduhwx9ar for
+ <nikola.ilic.alfa@gmail.com>; Fri, 03 Jan 2025 15:07:38 -0800 (PST)
+Received: from [10.0.8.97] by smtp.brza-zarada.example with ESMTPSA id
+ 5wppv7g1ge; Sat, 04 Jan 2025 00:07:37 +0100
+Return-Path: <info@brza-zarada.example>
+Authentication-Results: mx.google.com; dkim=none; spf=softfail (google.com:
+ domain of transitioning info@brza-zarada.example does not designate
+ 198.51.100.57 as permitted sender) smtp.mailfrom=info@brza-zarada.example;
+ dmarc=fail (p=NONE sp=NONE dis=NONE) header.from=brza-zarada.example
+From: Brza zarada <info@brza-zarada.example>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa@gmail.com>
+Subject: Osvojili ste nagradu!
+Date: Sat, 04 Jan 2025 00:07:00 +0100
+Message-ID: <95909a3a1bc261e8.13@smtp.brza-zarada.example>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Zdravo,
+
+možemo li danas kratko da se čujemo oko ovoga?
+
+Pozdrav,
+Brza

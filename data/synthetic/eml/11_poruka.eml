@@ -1,0 +1,32 @@
+X-GM-THRID: 1829514922788692779
+X-Gmail-Labels: Inbox,Unread
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from mail-sor-f41.google.com (mail-sor-f41.google.com. [192.0.2.87])
+ by mx.google.com with ESMTPS id sdgytfj9jpjnsl for
+ <nikola.ilic.alfa@gmail.com>; Sat, 04 Jan 2025 03:50:53 -0800 (PST)
+Received: from [10.0.4.70] by mail-sor-f41.google.com with ESMTPSA id
+ 0m8tzg7vd3; Sat, 04 Jan 2025 12:50:51 +0100
+Return-Path: <nemanja.ilic93@gmail.com>
+Authentication-Results: mx.google.com; dkim=pass header.i=@gmail.com
+ header.s=mail header.b=ejt6ly9w; spf=pass (google.com: domain of
+ nemanja.ilic93@gmail.com designates 192.0.2.87 as permitted sender)
+ smtp.mailfrom=gmail.com; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=gmail.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gmail.com; s=mail;
+ h=from:to:subject:date:message-id;
+ bh=f0z9dYsnANKbK30ZQW56I84B6XGdUXfiJ0j37GFLjHY=;
+ b=f0z9dYsnANKbK30ZQW56I84B6XGdUXfiJ0j37GFLjHY=
+From: Nemanja =?utf-8?q?Ili=C4=87?= <nemanja.ilic93@gmail.com>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa@gmail.com>
+Subject: =?utf-8?b?0KDQvtGS0LXQvdC00LDQvQ==?=
+Date: Sat, 04 Jan 2025 12:50:19 +0100
+Message-ID: <CAjWTbRq2zxPMJR14CnS7BGy1wVGoegdaHpgjHSZjL@mail.gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ћао,
+
+како си? Јави се кад стигнеш.
+
+Nemanja

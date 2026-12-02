@@ -1,0 +1,33 @@
+X-GM-THRID: 1822060460108988446
+X-Gmail-Labels: Archived,Opened
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from mx1.gama-trade.example (mx1.gama-trade.example. [192.0.2.32])
+ by mx.google.com with ESMTPS id umf91l96cyoqd1 for
+ <nikola.ilic.alfa@gmail.com>; Fri, 03 Jan 2025 08:23:11 -0800 (PST)
+Received: from [10.0.5.163] by mx1.gama-trade.example with ESMTPSA id
+ q2b0fud9tq; Fri, 03 Jan 2025 17:23:06 +0100
+Return-Path: <tamara.simic@gama-trade.example>
+Authentication-Results: mx.google.com; dkim=pass header.i=@gama-trade.example
+ header.s=mail header.b=0t1a2dl7; spf=pass (google.com: domain of
+ tamara.simic@gama-trade.example designates 192.0.2.32 as permitted sender)
+ smtp.mailfrom=gama-trade.example; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=gama-trade.example
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=gama-trade.example;
+ s=mail; h=from:to:subject:date:message-id;
+ bh=HwNTqznJMNTwMfCeVsLZhrAxmR7CZ2mMsFFkFXQCD1Y=;
+ b=HwNTqznJMNTwMfCeVsLZhrAxmR7CZ2mMsFFkFXQCD1Y=
+From: Tamara =?utf-8?q?Simi=C4=87?= <tamara.simic@gama-trade.example>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikola.ilic.alfa@gmail.com>
+Cc: Jelena =?utf-8?q?Markovi=C4=87?= <jelena.markovic@alfa-doo.example>
+Subject: Re: Ponuda za interni ERP
+Date: Fri, 03 Jan 2025 17:23:03 +0100
+Message-ID: <a6584403600a8820.6@mx1.gama-trade.example>
+In-Reply-To: <CAUWvB0hcTVQpAmToCp8SoC0X9UVIIlOBed8Ml9Z4J@mail.gmail.com>
+References: <CAUWvB0hcTVQpAmToCp8SoC0X9UVIIlOBed8Ml9Z4J@mail.gmail.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Hvala na informaciji, potvrđujem.
+
+Tamara

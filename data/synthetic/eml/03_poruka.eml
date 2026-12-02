@@ -1,0 +1,32 @@
+X-GM-THRID: 1826359200541083735
+X-Gmail-Labels: Inbox,Opened
+Delivered-To: nikola.ilic.alfa@gmail.com
+Received: from sonic301.consmr.mail.yahoo.com (sonic301.consmr.mail.yahoo.com.
+ [192.0.2.98]) by mx.google.com with ESMTPS id ctsyjktzx3wd0q for
+ <nikola.ilic.alfa@gmail.com>; Thu, 02 Jan 2025 09:09:20 -0800 (PST)
+Received: from [10.0.0.156] by sonic301.consmr.mail.yahoo.com with ESMTPSA id
+ s6bfjongns; Thu, 02 Jan 2025 18:09:16 +0100
+Return-Path: <bojan.tomic@yahoo.com>
+Authentication-Results: mx.google.com; dkim=pass header.i=@yahoo.com
+ header.s=mail header.b=7wkykdob; spf=pass (google.com: domain of
+ bojan.tomic@yahoo.com designates 192.0.2.98 as permitted sender)
+ smtp.mailfrom=yahoo.com; dmarc=pass (p=NONE sp=NONE dis=NONE)
+ header.from=yahoo.com
+DKIM-Signature: v=1; a=rsa-sha256; c=relaxed/relaxed; d=yahoo.com; s=mail;
+ h=from:to:subject:date:message-id;
+ bh=WTxiDntko4gSfMgR955uU2pl+s6x2gYWJVSmuG8+ZEo=;
+ b=WTxiDntko4gSfMgR955uU2pl+s6x2gYWJVSmuG8+ZEo=
+From: Bojan =?utf-8?q?Tomi=C4=87?= <bojan.tomic@yahoo.com>
+To: Nikola =?utf-8?q?Ili=C4=87?= <nikolailicalfa@gmail.com>
+Subject: =?utf-8?q?=C5=A0ta?= ima novo?
+Date: Thu, 02 Jan 2025 18:09:15 +0100
+Message-ID: <b6d547d8b9d8d5fa.3@sonic301.consmr.mail.yahoo.com>
+Content-Type: text/plain; charset="utf-8"
+Content-Transfer-Encoding: 8bit
+MIME-Version: 1.0
+
+Ej,
+
+važži za subotu, vidimo se.
+
+Bojan
